@@ -1,0 +1,16 @@
+{
+  "name": "porta-bandeira-multiplayer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local WebSocket room and WebRTC signaling infrastructure for Porta-Bandeira",
+  "scripts": {
+    "start": "node multiplayer-server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
