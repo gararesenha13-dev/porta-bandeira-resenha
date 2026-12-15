@@ -1,16 +1,40 @@
 /**
- * Dados das 5 ilhas — Porta-Bandeira
- * Protótipo independente
+ * ============================================================================
+ * ISLANDS DATA — Guarda da Bandeira / Porta-Bandeira
+ * ============================================================================
+ * 
+ * Este arquivo é a FONTE DE VERDADE dos dados das ilhas.
+ * 
+ * REGRAS DE DESIGN (resumo):
+ * - As ilhas são etapas de progressão, não só biomas cosméticos.
+ * - A partir do nível 50 o jogador deve ir para Sakura (ficar na Original rende pouco).
+ * - Jogador pode voltar para ilhas antigas, mas para de receber novas evoluções.
+ * - Itens esquecidos desaparecem de forma cuidadosa (não quebrar o jogo).
+ * - Recompensa principal = MOEDAS com salto agressivo entre ilhas.
+ * - Cada ilha tem: visual próprio, inimigos novos/reskins, itens exclusivos,
+ *   música, construções específicas e mini-objetivos.
+ * - Ilha Misteriosa = tema LUA (ainda parcialmente secreto).
+ * 
+ * Para entender o design completo, leia: DESIGN-ILHAS.md
+ * Para saber como integrar com o jogo principal, leia: INTEGRACAO.md
+ * 
+ * Branch: Grokwork
+ * ============================================================================
  */
 
 const ISLANDS = [
+  // --------------------------------------------------------------------------
+  // ILHA ORIGINAL — Nível 1
+  // Tutorial eterno. Deve ter botão para o jogador melhorar ela.
+  // Inimigos mais básicos. Visual verde e seguro.
+  // --------------------------------------------------------------------------
   {
     id: 'original',
     name: 'Ilha Original',
     unlockLevel: 1,
     color: '#4caf50',
     short: 'Terras verdes, fortaleza e o início da jornada.',
-    description: 'A ilha inicial. Florestas, caminhos de terra e a fortaleza principal. Ambiente seguro para aprender os fundamentos.',
+    description: 'A ilha inicial. Florestas, caminhos de terra e a fortaleza principal. Ambiente seguro para aprender os fundamentos. Continua com cara de tutorial.',
     bg: '#14281f',
     ground: '#2e7d32',
     accent: '#81c784',
@@ -22,15 +46,24 @@ const ISLANDS = [
       { x: 820, y: 400, r: 36, type: 'fortress', label: 'Fortaleza' }
     ],
     trees: 7,
-    special: null
+    special: null,
+    coinMultiplier: 1
   },
+
+  // --------------------------------------------------------------------------
+  // ILHA SAKURA — Nível 50
+  // Primeira grande mudança de ritmo.
+  // Cerejeiras, templos, pontes, água com pétalas.
+  // Inimigos novos + reskins temáticos.
+  // Itens exclusivos e construções específicas da ilha.
+  // --------------------------------------------------------------------------
   {
     id: 'sakura',
     name: 'Ilha Sakura',
     unlockLevel: 50,
     color: '#f48fb1',
     short: 'Cerejeiras, pétalas rosas e arquitetura japonesa.',
-    description: 'Cerejeiras eternas, templos de madeira e névoa rosa. A primavera eterna esconde desafios sutis.',
+    description: 'Cerejeiras eternas, templos de madeira e névoa rosa. A primavera eterna esconde desafios sutis. Primeira ilha com salto grande de recompensa.',
     bg: '#2a1525',
     ground: '#ad1457',
     accent: '#f8bbd0',
@@ -42,15 +75,23 @@ const ISLANDS = [
       { x: 780, y: 410, r: 34, type: 'petals', label: 'Círculo de Pétalas' }
     ],
     trees: 6,
-    special: 'petals'
+    special: 'petals',
+    coinMultiplier: 10
   },
+
+  // --------------------------------------------------------------------------
+  // ILHA DE GELO — Nível 100
+  // Tempestade de neve que reduz visão.
+  // Chão NÃO é escorregadio de verdade (só visual + efeitos).
+  // Evento especial: tempestade de neve.
+  // --------------------------------------------------------------------------
   {
     id: 'ice',
     name: 'Ilha de Gelo',
     unlockLevel: 100,
     color: '#81d4fa',
     short: 'Neve, castelos de cristal e frio intenso.',
-    description: 'Montanhas congeladas, lagos de gelo e castelos translúcidos. O chão escorrega e o frio castiga quem fica parado.',
+    description: 'Montanhas congeladas, lagos de gelo e castelos translúcidos. Tempestades de neve reduzem a visão. O frio é mais visual e atmosférico do que físico.',
     bg: '#0c1c2e',
     ground: '#0277bd',
     accent: '#b3e5fc',
@@ -64,15 +105,23 @@ const ISLANDS = [
       { x: 820, y: 400, r: 30, type: 'lake', label: 'Lago Congelado' }
     ],
     trees: 0,
-    special: 'slippery'
+    special: 'slippery',
+    coinMultiplier: 30
   },
+
+  // --------------------------------------------------------------------------
+  // ILHA DE FOGO — Nível 150
+  // Lava dá dano, mas não atrapalha muito o movimento.
+  // Erupções periódicas (não obrigatório em todas as ilhas).
+  // Visual e inimigos mais agressivos.
+  // --------------------------------------------------------------------------
   {
     id: 'fire',
     name: 'Ilha de Fogo',
     unlockLevel: 150,
     color: '#ff7043',
     short: 'Vulcões, rios de lava e calor extremo.',
-    description: 'Terra rachada, vulcões ativos e lava fluindo. Fique longe das poças de magma ou sofra as consequências.',
+    description: 'Terra rachada, vulcões ativos e lava fluindo. A lava causa dano, mas não trava o movimento do jogador. Erupções podem ocorrer periodicamente.',
     bg: '#2a0c0c',
     ground: '#bf360c',
     accent: '#ffab91',
@@ -87,15 +136,24 @@ const ISLANDS = [
       { x: 800, y: 410, r: 30, type: 'obsidian', label: 'Obsidiana' }
     ],
     trees: 0,
-    special: 'heat'
+    special: 'heat',
+    coinMultiplier: 80
   },
+
+  // --------------------------------------------------------------------------
+  // ILHA MISTERIOSA — LUA — Nível 300
+  // Tema lunar (não revelar totalmente no começo do jogo).
+  // Sem gravidade diferente.
+  // Senso de história + fica cada vez mais agressiva.
+  // Clima estranho e crescente em perigo.
+  // --------------------------------------------------------------------------
   {
     id: 'mysterious',
     name: 'Ilha Misteriosa',
     unlockLevel: 300,
     color: '#b39ddb',
-    short: 'Temática provisória — mistério e anomalias.',
-    description: 'Estrutura preparada. Tema definitivo ainda será definido pelo fundador. Ambiente de alto nível com anomalias flutuantes.',
+    short: 'Tema lunar — mistério e agressividade crescente.',
+    description: 'Ilha misteriosa com temática lunar. Ainda não deve ser totalmente revelada no início do jogo. Transmite sensação de história e fica progressivamente mais perigosa e agressiva.',
     bg: '#1a1028',
     ground: '#4a148c',
     accent: '#d1c4e9',
@@ -106,10 +164,15 @@ const ISLANDS = [
       { x: 650, y: 390, r: 42, type: 'gate', label: 'Portal Instável' }
     ],
     trees: 0,
-    special: 'anomaly'
+    special: 'anomaly',
+    coinMultiplier: 200
   }
 ];
 
+/**
+ * Retorna uma ilha pelo id.
+ * Usado pelo engine e pela API de integração.
+ */
 function getIsland(id) {
   return ISLANDS.find(i => i.id === id) || null;
 }
