@@ -566,6 +566,6 @@ Esta seção reúne os efeitos de Lua já recuperados, preservando os registros 
 - Passam a existir três magos de água.
 - Um dos três tem afinidade com gelo.
 
-### 🌊 + ❄️ Gelo
-- **Possível efeito mencionado em 17/12/2026, aguardando confirmação do criador:** criaturas/pessoas com afinidade de gelo recebem um bônus de velocidade.
-- O criador pronunciou “Oceano + água”; como Água não é um dos núcleos listados, não atribuir esta mecânica definitivamente a Oceano + Gelo até confirmar.
+### 🌊 + 💧 Água — variação/clone do núcleo dos Oceanos
+- “Água” é tratado pelo criador como praticamente o mesmo núcleo dos Oceanos, assim como Inferno e Demônio são nomes equivalentes no projeto.
+- Criaturas/unidades com afinidade de gelo recebem um bônus de velocidade.
