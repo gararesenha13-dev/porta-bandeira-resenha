@@ -555,3 +555,17 @@ Esta seção reúne os efeitos de Lua já recuperados, preservando os registros 
 - Todos os dinossauros crescem 35% e causam 20% mais dano.
 
 **Observação:** o criador também mencionou um efeito de empurrão que aparece a cada cinco ondas e esclareceu que ele pertence a uma fusão envolvendo Lua, não à fusão de Sakura já existente. O segundo núcleo dessa combinação ainda não foi identificado com segurança; por isso, o efeito foi preservado como informação a identificar, sem atribuir uma combinação incorreta.
+
+
+## 🌊 Complemento — fusões do Núcleo dos Oceanos (17/12/2026)
+
+### 🌊 + 🌪️ Vento
+- Além dos efeitos de corrente já registrados, a fusão puxa e empurra os inimigos em direções opostas.
+
+### 🌊 + ✨ Magia
+- Passam a existir três magos de água.
+- Um dos três tem afinidade com gelo.
+
+### 🌊 + ❄️ Gelo
+- **Possível efeito mencionado em 17/12/2026, aguardando confirmação do criador:** criaturas/pessoas com afinidade de gelo recebem um bônus de velocidade.
+- O criador pronunciou “Oceano + água”; como Água não é um dos núcleos listados, não atribuir esta mecânica definitivamente a Oceano + Gelo até confirmar.
