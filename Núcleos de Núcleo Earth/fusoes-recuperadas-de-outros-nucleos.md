@@ -566,6 +566,6 @@ Esta seção reúne os efeitos de Lua já recuperados, preservando os registros 
 - Passam a existir três magos de água.
 - Um dos três tem afinidade com gelo.
 
-### 🌊 + 💧 Água — variação/clone do núcleo dos Oceanos
-- “Água” é tratado pelo criador como praticamente o mesmo núcleo dos Oceanos, assim como Inferno e Demônio são nomes equivalentes no projeto.
+### Efeito associado ao Núcleo dos Oceanos (não é uma fusão com um núcleo Água)
 - Criaturas/unidades com afinidade de gelo recebem um bônus de velocidade.
+- **Correção do criador:** Água não é um núcleo separado e não deve aparecer como parceiro de fusão. O efeito fica registrado como buff associado aos Oceanos, até que sua classificação exata seja especificada.
