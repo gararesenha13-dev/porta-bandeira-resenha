@@ -60,9 +60,11 @@ Este arquivo reúne fusões de diferentes núcleos recuperadas das conversas e m
 - Revela características e afinidades dos inimigos.
 - Quanto maior a afinidade com fogo, maior o dano de fogo recebido.
 
-### 🔥 + 🌊 Oceanos
-- A cada cinco inimigos, uma onda de lava empurra e queima os inimigos.
-- Inimigos imunes a fogo não são queimados.
+### 🔥 + 🌊 Oceanos — Ondas de Lava
+- A cada cinco inimigos, surge uma onda de lava.
+- A onda empurra os inimigos atingidos.
+- A onda queima os inimigos atingidos.
+- Criaturas com afinidade de fogo não são queimadas.
 
 ### 🔥 + ✨ Magia
 - O mago lança bolas de fogo mais fortes, com características de fogo.
