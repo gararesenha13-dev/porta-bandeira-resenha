@@ -408,3 +408,81 @@ As sete combinações recentes estão organizadas em documento separado, incluin
 - Não apagar nem substituir documentos existentes.
 - Não implementar nada no código sem autorização explícita.
 - Este é o projeto Porta-Bandeira Resenha, separado de Blue Lock FIFA.
+
+
+---
+
+# Atualização de 17/12/2026 — registros complementares confirmados
+
+Esta atualização acrescenta combinações que estavam ausentes do índice anterior. O texto anterior foi preservado.
+
+## 😇 + 😈 Anjos + Demônios (Inferno)
+- O criador confirmou que as fusões do núcleo dos Anjos estão concluídas e também que todas as fusões do núcleo do Inferno estão concluídas.
+- Portanto, Anjos + Demônios é uma fusão existente/concluída e não pode ser omitida do catálogo.
+- **Efeito específico:** ainda não foi recuperado nesta conversa. Não inventar nem confundir com outras fusões que envolvem Anjos ou Inferno.
+
+## ☀️ Fusões do Núcleo do Sol — registro detalhado
+
+### ☀️ + 🧠 Superinteligência
+- Dá um burst no castelo.
+- Todas as IAs ficam mais inteligentes.
+- Outros efeitos ainda serão explicados pelo criador.
+- **Status:** incompleta.
+
+### ☀️ + ✨ Magia
+- Durante o dia, as magias ficam muito mais fortes e maiores.
+- Exemplo: a bola de fogo do mago ganha tamanho muito maior.
+- A força depende do nível do castelo.
+- No nível máximo, o efeito pode lembrar o Sol Cruel de Escanor.
+- **Status:** conceito definido; balanceamento pendente.
+
+### ☀️ + 🦖 Primitiva
+- Invoca até quatro besouros.
+- Aproximadamente a cada 10 segundos, dão uma cabeçada em um inimigo.
+- A cabeçada causa dano considerável e também empurra o inimigo.
+- **Status:** conceito definido; balanceamento pendente.
+
+### ☀️ + 🌳 Natureza
+- Recursos e plantas crescem mais rápido.
+- Surgem mini tanques: pequenas criaturas terrestres que defendem a cidade e prendem inimigos.
+- A fusão aplica enfraquecimentos nos inimigos.
+- O criador pretende fortalecer e modificar esta fusão.
+- **Status:** em desenvolvimento.
+
+### ☀️ + 🌪️ Vento
+- Cria uma onda solar relacionada ao tornado.
+- O funcionamento completo ainda será explicado pelo criador.
+- **Status:** incompleta.
+
+### ☀️ + 🌙 Lua — Eclipse
+- Os buffs do Sol funcionam durante 24 horas, independentemente do horário.
+- Os buffs da Lua também funcionam durante 24 horas.
+- Os benefícios de dia e noite ficam ativos simultaneamente.
+- Criaturas aliadas recebem buffs solares durante a noite e buffs lunares durante o dia.
+- As criaturas aliadas ficam ainda mais fortes.
+- A ideia representa um Eclipse permanente.
+- **Efeito descartado:** enfraquecer criaturas com afinidade de gelo à noite. Não incluir.
+
+### ☀️ + 🌸 Sakura — Sakura Solar
+Proposta do ChatGPT, ainda não aprovada pelo criador:
+- Florescimento Solar: árvores e plantas crescem mais rápido.
+- Pétalas Curativas: pétalas douradas recuperam a vida das construções.
+- Bênção do Sol: aliados recebem fortalecimento temporário de dano e velocidade.
+- Floração Suprema: após determinado número de ondas, uma grande árvore Sakura floresce e fortalece aliados próximos.
+- **Status:** proposta aguardando avaliação; não tratar como mecânica definitiva.
+
+## 🦖 Correções recentes do Núcleo Primitivo
+- **Primitivo + Lua:** todos os dinossauros crescem 35% e causam 20% mais dano.
+- **Primitivo + Magia:** invoca um Hipogrifo que ataca inimigos.
+- **Primitivo + Vento:** ocorre uma onda de veneno a cada 10 segundos; detalhes de alcance, duração e intensidade não foram especificados.
+- **Primitivo + Sakura:** são cinco bonsais no total; eles lançam veneno nos inimigos que passam perto. A ideia inicialmente chamada de “Primitivo + água” foi corrigida pelo criador: é Primitivo + Sakura.
+- **Primitivo + Sol:** até quatro besouros dão cabeçadas aproximadamente a cada 10 segundos, causando dano considerável e empurrando os inimigos.
+- **Primitivo + Natureza:** existe um registro anterior de quatro Tricerátops com cabeçadas a cada aproximadamente seis segundos; o criador disse acreditar que a fusão já foi feita. Manter como provável/aguardando confirmação da versão final.
+
+## Controle de completude
+- Este arquivo é um catálogo de tudo que foi recuperado com segurança das conversas disponíveis, não uma garantia de que todas as combinações possíveis entre os 15 núcleos já estejam transcritas.
+- Uma combinação pode estar confirmada como concluída mesmo quando seu efeito detalhado ainda não foi recuperado.
+- Não converter ausência de descrição em “fusão não feita”.
+- Não inventar mecânicas, nomes, tempos, percentuais ou balanceamento.
+- Não implementar nada no código sem autorização explícita.
+- Preservar versões anteriores e registrar novas correções como adendos.
