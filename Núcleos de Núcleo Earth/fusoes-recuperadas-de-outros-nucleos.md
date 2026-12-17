@@ -596,3 +596,98 @@ Esta seção reúne os efeitos de Lua já recuperados, preservando os registros 
 ### Efeito associado ao Núcleo dos Oceanos (não é uma fusão com um núcleo Água)
 - Criaturas/unidades com afinidade de gelo recebem um bônus de velocidade.
 - **Correção do criador:** Água não é um núcleo separado e não deve aparecer como parceiro de fusão. O efeito fica registrado como buff associado aos Oceanos, até que sua classificação exata seja especificada.
+
+
+---
+
+## Complemento de 17/12/2026 — fusões recuperadas e confirmadas pelo criador
+
+Este complemento preserva a ordem já estabelecida para os núcleos e não reabre fusões antigas de Fogo, Gelo, Anjos ou Inferno. Combinações invertidas não devem ser duplicadas como fusões diferentes.
+
+### ⚙️ Núcleo de Máquinas — complementos
+
+#### ⚙️ + 🌙 Lua
+- O robô fica mais rápido.
+- Ganha resistência.
+- Passa a percorrer o mapa.
+
+#### ⚙️ + 🧠 Superinteligência
+- O robô fica mais rápido.
+- Coleta mais materiais e identifica/obtém novos recursos.
+- Pode receber uma mini-arma como melhoria.
+
+#### ⚙️ + 🌊 Oceanos
+- As ondas fortalecem o robô.
+- Ele passa a lançar pequenas ondas para defender a base.
+
+#### ⚙️ + ✨ Magia
+- Passam a existir três robôs.
+- Um deles permanece na base para defendê-la e ataca usando magia.
+- A magia usada depende da afinidade do jogador.
+- A escolha da magia faz parte do terceiro efeito de um núcleo evoluído.
+- O mago fica muito mais rápido e os robôs recebem vários bônus.
+
+#### ⚙️ + ☀️ Sol
+- Durante o dia, o robô corta madeira mais rapidamente e extrai/minera pedras mais rapidamente.
+- Também busca materiais a distâncias maiores do que normalmente alcançaria.
+
+#### ⚙️ + 🦖 Primitiva
+- Desbloqueia um T-Rex.
+- O robô também ajuda a defender a base.
+- É uma fusão muito poderosa, mas não deve superar a força da fusão com Inferno/Demônios.
+
+#### ⚙️ + 🌳 Natureza
+- É a fusão utilitária mais poderosa, sem foco principal em ataque.
+- O robô fica mais rápido e realiza todas as tarefas mais rapidamente.
+- Extrai pedras mais rapidamente.
+- Fica mais resistente.
+- Recebe um machado melhor.
+- Pode ficar invisível.
+
+#### ⚙️ + 🌪️ Vento
+- Envia um robô de ataque.
+- Cria mini-tornados robóticos que circulam a base.
+- É possível aprimorá-los até o limite de quatro tornadinhos.
+
+#### ⚙️ + 🌸 Sakura
+- O robô consegue se reparar automaticamente.
+- Durante o efeito, coleta madeira quase instantaneamente.
+
+#### ⚙️ + 🐉 Dragão
+- Mantém-se o registro já existente: Dragão Robótico, com mini-dragõezinhos que atacam usando lasers V2.
+
+#### ⚙️ + 🔥 Fogo, ⚙️ + ❄️ Gelo e ⚙️ + 😇 Anjos
+- Já foram definidas anteriormente pelo criador.
+- Preservar as versões e a ordem já estabelecidas; não reinventar nem substituir seus efeitos.
+
+#### ⚙️ + 😈 Inferno/Demônios
+- Já definida anteriormente pelo criador.
+- Preservar a versão existente, sem criar uma nova interpretação.
+
+### 🌸 Núcleo Sakura — complementos
+
+#### 🌸 + 😈 Inferno — Necromancia
+- A cada cinco ondas, criaturas malignas são aprimoradas.
+- Esqueletos e outras criaturas relacionadas à necromancia ficam mais fortes.
+- Combina especialmente bem com o Mago Necromante.
+- Criaturas aliadas consideradas do bem — incluindo criaturas angelicais — são automaticamente exterminadas.
+
+#### 🌸 + 🌪️ Vento
+- Começa a conceder efeitos benéficos aos aliados.
+
+#### 🌸 + ✨ Magia
+- As magias ficam até cinco vezes mais fortes em dano.
+- As magias ficam até dez vezes maiores em tamanho.
+- Os multiplicadores dependem do material.
+
+### 🌙 Núcleo da Lua — complementos
+
+#### 🌙 + ✨ Magia
+- As magias ficam até dez vezes maiores em tamanho.
+
+#### 🌙 + 🌸 Sakura
+- Começam a aparecer pétalas de Sakura.
+- O efeito estimula o crescimento de magias e elementos mágicos.
+- Os buffs também ficam maiores.
+
+**Regra de preservação:** os efeitos acima foram ditados pelo criador em 17/12/2026. Não acrescentar duração, frequência, valores ou condições que não tenham sido informados. Não alterar a ordem oficial dos núcleos nem duplicar a mesma fusão no sentido inverso.
