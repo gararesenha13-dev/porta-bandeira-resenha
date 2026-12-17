@@ -559,6 +559,12 @@ Esta seção reúne os efeitos de Lua já recuperados, preservando os registros 
 
 ## 🌊 Complemento — fusões do Núcleo dos Oceanos (17/12/2026)
 
+### 🌊 + ❄️ Gelo — Onda Glacial
+- A onda empurra os inimigos com muito mais força.
+- Também desacelera e congela os inimigos.
+- A duração do congelamento é dobrada.
+- Os inimigos afetados recebem o dobro de dano.
+
 ### 🌊 + 🌪️ Vento
 - Além dos efeitos de corrente já registrados, a fusão puxa e empurra os inimigos em direções opostas.
 
