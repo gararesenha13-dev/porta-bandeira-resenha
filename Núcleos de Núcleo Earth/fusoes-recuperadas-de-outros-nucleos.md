@@ -140,6 +140,15 @@ Este arquivo reúne fusões de diferentes núcleos recuperadas das conversas e m
 - A fusão também recupera aliados e pode impedir que sejam derrotados, oferecendo uma segunda chance.
 - O funcionamento exato dessa segunda chance ainda será detalhado pelo criador.
 
+
+
+### Situação das demais combinações dos Anjos
+- 😇 + 🔥 Fogo: já definida anteriormente pelo criador; não está pendente.
+- 😇 + ❄️ Gelo: já definida anteriormente pelo criador; não está pendente.
+- 😇 + ☀️ Sol: já definida anteriormente pelo criador; não está pendente.
+- 😇 + 😈 Inferno/Demônios: já definida anteriormente pelo criador; não está pendente. O criador poderá complementar o detalhe da corrupção depois, sem que isso signifique que a fusão esteja por fazer.
+
+**Importante:** as combinações acima não devem aparecer em listas de fusões faltantes. O bloco dos Anjos está sendo recuperado/organizado, não reaberto como trabalho pendente.
 ## 🌳 Fusões do Núcleo da Natureza
 
 ### 🌳 + 🌙 Lua
