@@ -102,33 +102,43 @@ Este arquivo reúne fusões de diferentes núcleos recuperadas das conversas e m
 ## 😇 Fusões do Núcleo dos Anjos
 
 ### 😇 + 🐉 Dragão
-- Causa dano adicional contra inimigos malignos.
-- Reduz em 50% a força do inimigo mais forte.
+- O dragão causa muito mais dano contra criaturas malignas.
+- Enfraquece o inimigo mais forte, reduzindo sua força em 50%.
 
 ### 😇 + 🌙 Lua
-- Um segundo raio cai durante a noite.
-- Prioriza inimigos mais fracos ou de suporte.
+- Durante a noite, cai um segundo raio.
+- O raio principal pode focar o inimigo mais forte; o segundo raio prioriza inimigos mais fracos e unidades de suporte, para impedir que os suportes permaneçam atuando.
+- A fusão também enfraquece inimigos e remove seus buffs, conforme descrição já registrada.
 
 ### 😇 + ⚙️ Máquinas
-- O robô fica mais rápido e ajuda a curar aliados.
+- Surge um robô auxiliar muito mais rápido.
+- Ele cura personagens aliados que estejam por perto.
 
 ### 😇 + 🌊 Oceanos
-- As ondas causam dano adicional contra inimigos malignos.
+- As ondas causam muito mais dano contra inimigos malignos.
 
 ### 😇 + ✨ Magia
-- Remove buffs dos inimigos.
+- O mago purifica os inimigos, removendo qualquer buff que eles tenham.
 
 ### 😇 + 🧠 Superinteligência
-- O raio atinge inimigos considerados bons.
+- O raio também causa dano a criaturas consideradas boas.
 
 ### 😇 + 🦖 Primitiva
-- O velociraptor causa dano adicional contra inimigos malignos.
+- O velociraptor causa muito mais dano contra criaturas malignas.
 
 ### 😇 + 🌳 Natureza
-- Enfraquece inimigos e fortalece/cura aliados.
+- As árvores enfraquecem qualquer criatura maligna que se aproxime.
+- Aliados que se aproximam das árvores recebem fortalecimento e cura.
 
 ### 😇 + 🌪️ Vento
-- Há registro de três tornados; detalhes completos precisam ser confirmados.
+- A cada 25 inimigos, surgem três tornados.
+- Os tornados causam dano e purificam.
+- Quando passam perto de aliados, deixam esses aliados mais fortes.
+
+### 😇 + 🌸 Sakura
+- A cada cinco ondas, ocorre automaticamente a reparação de construções danificadas.
+- A fusão também recupera aliados e pode impedir que sejam derrotados, oferecendo uma segunda chance.
+- O funcionamento exato dessa segunda chance ainda será detalhado pelo criador.
 
 ## 🌳 Fusões do Núcleo da Natureza
 
