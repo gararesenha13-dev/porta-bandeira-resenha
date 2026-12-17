@@ -501,3 +501,57 @@ O criador esclareceu que esta descrição foi recuperada de um chat antigo e dev
 - Essa entidade aplica maldições nos inimigos e concede bênçãos aos aliados.
 
 **Nota de preservação:** manter esta versão como registro antigo recuperado. Não decidir por conta própria a interpretação do raio triplicado nem acrescentar outros efeitos.
+
+
+## 🌙 Complemento — fusões do Núcleo da Lua (17/12/2026)
+
+Esta seção reúne os efeitos de Lua já recuperados, preservando os registros anteriores e acrescentando os detalhes ditados pelo criador nesta data.
+
+### 🌙 + 🐉 Dragão — Dragão Lunar
+- O dragão ganha maior alcance, ataca de mais longe e seu fogo fica maior.
+- A Lua altera o ciclo de forma inversa ao Sol.
+
+### 🌙 + ❄️ Gelo
+- Durante a noite, os inimigos ficam muito mais fáceis de congelar.
+
+### 🌙 + 🔥 Fogo — Roubo de Bênçãos
+- Durante a noite, os inimigos ficam enfraquecidos.
+- A fusão pode roubar buffs dos inimigos e transferi-los para aliados.
+- O registro detalhado inclui buffs médicos/de cura entre os bônus que podem ser roubados.
+
+### 🌙 + 🌊 Oceanos
+- Na lua cheia, as habilidades aquáticas e as ondas ficam maiores e mais fortes.
+- A Lua altera o ciclo de forma inversa ao Sol.
+- **Complemento confirmado em 17/12/2026:** surge um tsunami que atinge os inimigos; o efeito acontece a cada cinco ondas.
+
+### 🌙 + ✨ Magia
+- **Confirmado em 17/12/2026:** as magias ficam maiores e são executadas mais rapidamente.
+
+### 🌙 + 🌳 Natureza
+- À noite, as árvores crescem e ficam mais fortes.
+- A fusão oferece cura durante a noite.
+- A produção de materiais dobra (exemplo registrado: um tronco passa a render dois).
+
+### 🌙 + 🌪️ Vento
+- **Registro ditado em 17/12/2026:** o tornado cria dez clones que ficam espalhados pelo mapa.
+- A descrição não especifica duração, comportamento ou intervalo dos clones; não acrescentar esses detalhes.
+
+### 🌙 + 😇 Anjos
+- Durante a noite, surge um segundo raio.
+- O raio adicional prioriza inimigos mais fracos e unidades de suporte.
+- A fusão também rouba buffs dos inimigos e fortalece aliados.
+
+### 🌙 + 😈 Inferno
+- Muitos inimigos próximos à cidade são enfraquecidos.
+- Exemplo registrado: cerca de dez inimigos próximos equivalem a 10% de enfraquecimento.
+- Remove buffs quando disponíveis; se não houver buffs, o efeito afeta a vida.
+
+### 🌙 + ☀️ Sol — Eclipse
+- Os buffs do Sol e da Lua ficam ativos durante 24 horas, simultaneamente, independentemente de ser dia ou noite.
+- Aliados recebem os benefícios solares à noite e os lunares durante o dia, ficando ainda mais fortes.
+- Representa um Eclipse permanente.
+
+### 🌙 + 🦖 Primitiva
+- Todos os dinossauros crescem 35% e causam 20% mais dano.
+
+**Observação:** o criador também mencionou um efeito de empurrão que aparece a cada cinco ondas e esclareceu que ele pertence a uma fusão envolvendo Lua, não à fusão de Sakura já existente. O segundo núcleo dessa combinação ainda não foi identificado com segurança; por isso, o efeito foi preservado como informação a identificar, sem atribuir uma combinação incorreta.
