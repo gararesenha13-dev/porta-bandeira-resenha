@@ -486,3 +486,18 @@ Proposta do ChatGPT, ainda não aprovada pelo criador:
 - Não inventar mecânicas, nomes, tempos, percentuais ou balanceamento.
 - Não implementar nada no código sem autorização explícita.
 - Preservar versões anteriores e registrar novas correções como adendos.
+
+
+## 😇😈 Anjos + Demônios — Híbrido Celestial (registro antigo recuperado)
+
+O criador esclareceu que esta descrição foi recuperada de um chat antigo e deve ser arquivada como uma versão antiga da ideia, não tratada como uma mecânica nova criada nesta conversa.
+
+- A fusão causa mais dano contra mortos-vivos e criaturas do Inferno.
+- Também causa mais dano contra criaturas aéreas e celestiais, incluindo anjos.
+- O efeito do raio dos Anjos fica triplicado. **Não está especificado se isso significa triplicar a quantidade de raios ou o dano do raio.**
+- As maldições ficam mais fortes.
+- A maldição passa a poder atingir até criaturas angelicais.
+- Surge uma nova entidade híbrida, metade anjo e metade demônio, descrita como uma espécie de necromante/esqueleto.
+- Essa entidade aplica maldições nos inimigos e concede bênçãos aos aliados.
+
+**Nota de preservação:** manter esta versão como registro antigo recuperado. Não decidir por conta própria a interpretação do raio triplicado nem acrescentar outros efeitos.
