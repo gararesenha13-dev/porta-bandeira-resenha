@@ -1,0 +1,410 @@
+# Catálogo de fusões recuperadas — Porta-Bandeira Resenha
+
+Este arquivo reúne fusões de diferentes núcleos recuperadas das conversas e memórias disponíveis. É um registro documental, não uma especificação completa de todas as combinações do jogo.
+
+**Regra de fidelidade:** combinações confirmadas como existentes não devem ser marcadas como pendentes só porque faltam detalhes neste arquivo. Onde a descrição estiver incompleta, isso será indicado. Não inventar nem completar efeitos por conta própria.
+
+## 🌊 Fusões do Núcleo dos Oceanos
+
+### 🌊 + 🐉 Dragão
+- O dragão continua vivo e ajuda na defesa.
+- Enguias auxiliam o dragão; elas não o substituem.
+
+### 🌊 + 🌙 Lua
+- Na lua cheia, as habilidades aquáticas e as ondas ficam maiores e mais fortes.
+- A Lua altera o ciclo de forma inversa ao Sol.
+
+### 🌊 + 🧠 Superinteligência
+- Surgem cinco torretas aquáticas permanentes que atiram continuamente e causam dano alto.
+- Quando uma nova onda começa, elas recebem um fortalecimento.
+- Se sobreviverem e se reunirem, podem se combinar em um grande tanque aquático que dispara bolas de canhão muito fortes.
+- A fusão pode combinar-se com outros núcleos, conforme ideia registrada.
+
+### 🌊 + ✨ Magia
+- Ficam presentes três magos no total.
+- Um deles é uma cópia aquática que ataca usando gelo.
+
+### 🌊 + ☀️ Sol
+- Durante o dia, a cada cinco ondas acontece um tsunami em uma área.
+- O tsunami causa dano enorme e altera o terreno.
+
+### 🌊 + 🦖 Primitiva
+- Dois Mosassauros gigantes patrulham o perímetro da cidade.
+- Aproximadamente a cada cinco segundos, um deles devora o inimigo mais forte.
+
+### 🌊 + 🌳 Natureza
+- As árvores crescem mais rápido e ficam mais fortes.
+- A produção de madeira dobra.
+
+### 🌊 + 🌪️ Vento
+- Correntes de água e vento puxam e empurram os inimigos.
+- Não são enguias elétricas.
+
+### 🌊 + 😈 Inferno
+- Inimigos amaldiçoados retornam na onda seguinte como aliados.
+- Retornam com vida normal e não têm duração limitada.
+
+## 🔥 Fusões do Núcleo do Fogo
+
+### 🔥 + 🐉 Dragão
+- Aumenta o alcance do fogo do dragão.
+
+### 🔥 + 🌙 Lua
+- Enfraquece inimigos durante a noite.
+- Pode roubar buffs dos inimigos e transferi-los para aliados.
+
+### 🔥 + ⚙️ Máquinas
+- O robô fica mais rápido e recebe um lança-chamas.
+
+### 🔥 + 🧠 Superinteligência
+- Revela características e afinidades dos inimigos.
+- Quanto maior a afinidade com fogo, maior o dano de fogo recebido.
+
+### 🔥 + 🌊 Oceanos
+- A cada cinco inimigos, uma onda de lava empurra e queima os inimigos.
+- Inimigos imunes a fogo não são queimados.
+
+### 🔥 + ✨ Magia
+- O mago lança bolas de fogo mais fortes, com características de fogo.
+
+### 🔥 + ☀️ Sol
+- Durante o dia, o alcance e a força do fogo aumentam.
+- Há registro de que o alcance pode dobrar.
+
+### 🔥 + 🦖 Primitiva
+- Os velociraptores ficam em chamas e deixam áreas de fogo no chão.
+
+### 🔥 + 🌳 Natureza
+- Cria uma barreira de folhas flamejantes.
+- Inimigos com afinidade de fogo recebem menos dano.
+
+### 🔥 + 😇 Anjos
+- Purifica inimigos malignos.
+- O dano depende da força do inimigo: 10%, 25% ou 50%.
+
+### 🔥 + 😈 Inferno
+- Existe uma torre que puxa inimigos.
+- A mecânica completa precisa ser recuperada; não acrescentar detalhes.
+
+### 🔥 + 🌸 Sakura
+- Repara automaticamente a cada cinco ondas.
+- Aliados com afinidade de fogo recebem velocidade de ataque.
+
+### 🔥 + 🌪️ Vento
+- Cria um tornado de fogo.
+
+### 🔥 + ❄️ Gelo
+- O jogador escolhe entre modo de ataque de fogo ou de gelo.
+- O modo de gelo tem maior alcance e congela.
+
+## 😇 Fusões do Núcleo dos Anjos
+
+### 😇 + 🐉 Dragão
+- Causa dano adicional contra inimigos malignos.
+- Reduz em 50% a força do inimigo mais forte.
+
+### 😇 + 🌙 Lua
+- Um segundo raio cai durante a noite.
+- Prioriza inimigos mais fracos ou de suporte.
+
+### 😇 + ⚙️ Máquinas
+- O robô fica mais rápido e ajuda a curar aliados.
+
+### 😇 + 🌊 Oceanos
+- As ondas causam dano adicional contra inimigos malignos.
+
+### 😇 + ✨ Magia
+- Remove buffs dos inimigos.
+
+### 😇 + 🧠 Superinteligência
+- O raio atinge inimigos considerados bons.
+
+### 😇 + 🦖 Primitiva
+- O velociraptor causa dano adicional contra inimigos malignos.
+
+### 😇 + 🌳 Natureza
+- Enfraquece inimigos e fortalece/cura aliados.
+
+### 😇 + 🌪️ Vento
+- Há registro de três tornados; detalhes completos precisam ser confirmados.
+
+## 🌳 Fusões do Núcleo da Natureza
+
+### 🌳 + 🌙 Lua
+- À noite, as árvores crescem e ficam mais fortes.
+- Há cura durante a noite.
+- A produção de materiais dobra (exemplo registrado: um tronco passa a render dois).
+
+### 🌳 + ✨ Magia
+- Surge um druida que cura e revive.
+- As plantas crescem mais rápido.
+- Protege a base com magia moderada; é uma fusão de suporte, não focada em ataque.
+
+### 🌳 + 🦖 Primitiva
+- Registro anterior: invoca quatro Tricerátops.
+- Eles atacam com cabeçadas, com intervalo aproximado de seis segundos.
+- O criador disse acreditar que esta combinação já foi feita; confirmar se este registro é a versão final.
+
+### 🌳 + 🌪️ Vento
+- Puxa os inimigos para o chão e cipós os prendem.
+
+### 🌳 + 🌸 Sakura
+- Uma árvore especial produz frutos que o jogador pode colher para se curar.
+- É a única fusão registrada que permite poções.
+- A nova poção combina cura e ataque.
+- Não possui classificação SSS.
+
+### 🌳 + ❄️ Gelo
+- Inimigos próximos às árvores ficam mais fáceis de congelar.
+
+### 🌳 + 😈 Inferno — Ira
+- Surge um jardineiro.
+- Quanto mais inimigos se aproximam das árvores, mais bravas elas ficam e mais dano causam.
+- As árvores acumulam o dano e o liberam de uma vez.
+
+### 🌳 + ☀️ Sol
+- As plantas e os recursos crescem mais rápido.
+- Surgem mini tanques/criaturas terrestres que defendem a cidade e prendem inimigos.
+- A fusão aplica enfraquecimentos nos inimigos.
+- O criador pretende continuar modificando e fortalecendo esta fusão.
+
+### 🌳 + ⚙️ Máquinas
+- É descrita como uma das melhores fusões utilitárias, sem foco em ataque.
+- Acelera atividades, incluindo mineração de pedra.
+- Aumenta a durabilidade e melhora o machado.
+- Há registro de invisibilidade; confirmar os detalhes antes de implementar.
+
+### 🌳 + 🐉 Dragão
+- O druida cura tudo.
+- Um clone do dragão circula na direção oposta, protegendo a vila e causando dano alto.
+
+### 🌳 + 🔥 Fogo
+- Cria uma barreira de folhas flamejantes.
+- Inimigos com afinidade de fogo recebem menos dano.
+
+### 🌳 + 🌊 Oceanos
+- As árvores crescem mais rápido e ficam mais fortes.
+- A madeira produzida dobra.
+
+### 🌳 + 😇 Anjos
+- Enfraquece inimigos e fortalece/cura aliados.
+
+## ❄️ Fusões do Núcleo de Gelo
+
+### ❄️ + 🐉 Dragão — Dragão Glacial
+- O dragão sobrevoa a cidade.
+- Seu sopro deixa os inimigos lentos em vez de incendiá-los.
+
+### ❄️ + 🔥 Fogo
+- O jogador escolhe entre modo de fogo e modo de gelo.
+- O modo de gelo tem maior alcance e congela.
+
+### ❄️ + 🌙 Lua
+- Os inimigos ficam mais fáceis de congelar durante a noite.
+
+### ❄️ + ⚙️ Máquinas
+- O robô fica mais rápido.
+- Deixa rastros de gelo, desliza e desacelera inimigos.
+
+### ❄️ + 🧠 Superinteligência
+- Desbloqueia uma torre de gelo com disparos rápidos.
+- Os disparos desaceleram/congelam inimigos.
+- A duração do efeito de lentidão dobra.
+
+### ❄️ + 🦖 Primitiva
+- O velociraptor ganha uma área em que os inimigos congelam mais rapidamente.
+
+### ❄️ + 🌳 Natureza
+- Inimigos próximos às árvores ficam mais fáceis de congelar.
+
+### ❄️ + 🌪️ Vento — Tornado Glacial
+- O nome Tornado Glacial está registrado.
+- O funcionamento detalhado ainda precisa ser recuperado.
+
+### ❄️ + 😇 Anjos
+- O raio congela os inimigos por cinco segundos.
+
+### ❄️ + 😈 Inferno
+- Criaturas corrompidas com afinidade de gelo ficam mais fortes e causam mais dano.
+- Permanecem corrompidas por 20 segundos, em vez de 10.
+
+### ❄️ + 🌸 Sakura
+- A cada cinco ondas, o edifício reparado automaticamente recebe um bônus de 10%.
+
+## 🧠 Fusões do Núcleo da Superinteligência
+
+### 🧠 + 🐉 Dragão
+- Três mini-dragões atacam os inimigos mais fracos.
+- Causam menos dano que o dragão principal, mas ainda causam dano significativo.
+
+### 🧠 + 🔥 Fogo
+- Revela características e afinidades dos inimigos.
+- Quanto maior a afinidade com fogo, maior o dano de fogo recebido.
+
+### 🧠 + ⚙️ Máquinas
+- O robô fica mais rápido.
+- Recolhe mais materiais e recebe melhoria de arma.
+
+### 🧠 + 🌊 Oceanos
+- Cinco torretas aquáticas permanentes atiram continuamente e causam dano alto.
+- Recebem fortalecimento quando uma nova onda começa.
+- Se sobreviverem e se reunirem, podem formar um grande tanque aquático com tiros de canhão muito fortes.
+
+### 🧠 + ☀️ Sol
+- Dá um burst no castelo.
+- Todas as IAs ficam mais inteligentes.
+- Outros efeitos ainda serão explicados pelo criador.
+
+### 🧠 + 🌳 Natureza — classificação SSS
+- Invoca dez robôs pequenos e móveis, não torretas fixas.
+- Cada robô possui sua própria arma/ataque.
+- Formam um pequeno exército e causam dano forte contra mortos-vivos.
+- Possuem velocidade de ataque.
+- Podem ser destruídos e retornar após 30 segundos ou após uma onda; o gatilho ainda não foi decidido.
+- Priorizam inimigos que ameaçam a cidade.
+- O jogador pode equipar cada robô individualmente, com armas e equipamentos diferentes.
+- O dano depende da arma equipada.
+- Se o jogador não os gerenciar, eles podem procurar armas deixadas por inimigos; essas armas são danificadas e mais fracas, podendo não compensar para jogadores avançados.
+
+### 🧠 + 😇 Anjos
+- O raio atinge inimigos considerados bons.
+
+### 🧠 + 😈 Inferno
+- Raios caem do céu.
+- Quanto mais criaturas demoníacas aparecem, mais dano elas recebem.
+
+### 🧠 + 🌸 Sakura
+- Aproximadamente a cada duas ondas, o jogador recebe recursos com quantidade baseada no nível do jogador.
+
+### 🧠 + ✨ Magia
+- O mago ganha um repertório grande de habilidades, incluindo magia negra e divina conforme a era.
+- Continua usando habilidades aleatórias, mas mais poderosas e com mais inteligência.
+- Há uma ideia futura de teleporte a partir do castelo: marcar um ponto no mapa e teleportar para lá. A parte de transporte fica para depois.
+
+### 🧠 + 🌪️ Vento
+- Ataca com ondas de vento e cortes de vento.
+- A ideia central registrada é o impulso.
+
+## 🐉 Outras fusões recuperadas do Núcleo do Dragão
+
+### 🐉 + 🌙 Lua
+- Dragão Lunar com alcance maior, ataques mais distantes e fogo maior.
+- A Lua altera o ciclo de forma inversa ao Sol.
+
+### 🐉 + ✨ Magia
+- Um novo mago monta no dragão.
+- O mago fortalece o dragão e aliados e também realiza ataques mágicos.
+
+### 🐉 + ☀️ Sol
+- Causa mais dano durante o dia.
+- O fogo do dragão dura mais e causa dano ao longo do tempo.
+
+### 🐉 + 🦖 Primitiva
+- Invoca ciclopes inspirados em criaturas de fantasia.
+- Usam malhos enormes e causam dano alto.
+- O impacto no chão gera uma onda de choque.
+
+### 🐉 + 🌳 Natureza
+- O druida cura tudo.
+- Um clone do dragão circula na direção oposta e protege a vila.
+
+### 🐉 + 🌪️ Vento
+- As mortes causadas pelo dragão geram explosões de vento.
+- O alcance do fogo aumenta bastante.
+- Causa dano adicional a criaturas voadoras.
+
+### 🐉 + 🌸 Sakura
+- O dragão fortalece aliados que passam por baixo dele.
+- Remove efeitos negativos dos aliados.
+
+## 🌙 Outras fusões recuperadas do Núcleo da Lua
+
+### 🌙 + 🔥 Fogo
+- Enfraquece inimigos durante a noite.
+- Pode roubar buffs dos inimigos e transferi-los para aliados.
+
+### 🌙 + 🌊 Oceanos
+- Na lua cheia, habilidades aquáticas e ondas ficam maiores e mais fortes.
+- A Lua altera o ciclo de forma inversa ao Sol.
+
+### 🌙 + 😈 Inferno
+- Quando muitos inimigos estão perto da cidade, eles ficam enfraquecidos.
+- Exemplo registrado: cerca de 10 inimigos próximos equivalem a 10% de enfraquecimento.
+- Remove buffs quando disponíveis; se não houver buffs, afeta a vida.
+
+## 😈 Fusões do Núcleo do Inferno — exemplos com efeitos recuperados
+
+O criador confirmou que **todas as fusões do Inferno já foram feitas**. Esta seção registra somente exemplos cujos efeitos foram recuperados; não representa uma lista de pendências.
+
+### 😈 + 🐉 Dragão — Gula
+- O dragão mantém seu sopro normal.
+- Aproximadamente a cada 10 segundos, prepara Devorar e elimina um inimigo.
+- A chama roxa amaldiçoa e enfraquece permanentemente o atributo mais fraco do inimigo.
+
+### 😈 + ⚙️ Máquinas
+- Existem três máquinas: um tanque foca no inimigo mais forte e duas máquinas rápidas focam inimigos de força média.
+- Espadas de fogo causam fogo e maldição.
+- Criaturas malignas próximas recebem buffs.
+- O golem é especialmente poderoso.
+- O criador classificou esta fusão como TOP 1.
+- Há uma relação ainda pouco clara entre uma maldição e reviver; não completar sem confirmação.
+
+### 😈 + 🌊 Oceanos — Inveja
+- Copia inimigos da onda anterior; as cópias começam com pouca vida.
+- Inimigos afetados pela maldição retornam na onda seguinte como aliados, com vida normal e sem limite de duração.
+
+### 😈 + ✨ Magia
+- O mago causa mais dano contra criaturas de alinhamento bom.
+- Ganha magia negra/maldições e necromancia.
+- Pode suspender inimigos no ar.
+- Alguns detalhes vieram de registros antigos e devem ser reconfirmados antes de implementar.
+
+### 😈 + 🧠 Superinteligência
+- Raios caem do céu.
+- Quanto mais criaturas demoníacas aparecem, mais dano elas recebem.
+
+### 😈 + 🌳 Natureza — Ira
+- Um jardineiro aparece.
+- Quanto mais inimigos se aproximam das árvores, mais bravas elas ficam e mais dano causam.
+- As árvores acumulam o dano e o liberam de uma vez.
+
+### 😈 + 🌙 Lua
+- Muitos inimigos próximos à cidade são enfraquecidos.
+- Exemplo registrado: cerca de 10 inimigos próximos equivalem a 10% de enfraquecimento.
+- Buffs são removidos quando disponíveis; caso contrário, o efeito afeta a vida.
+
+### 😈 + ☀️ Sol
+- Existe uma versão original definida pelo criador.
+- Não substituir nem reescrever essa versão com anotações posteriores; recuperar o registro original antes de documentar o efeito.
+
+### 😈 + 🦖 Primitiva
+- O criador confirmou que a fusão já foi feita.
+- O efeito completo precisa ser recuperado sem assumir que notas antigas de autoria incerta estão corretas.
+
+## 🌸 Outras fusões do Núcleo Sakura
+
+### 🌸 + 🌳 Natureza
+- Uma árvore especial produz frutos que o jogador pode colher para se curar.
+- É a única fusão registrada que permite poções.
+- A poção combina cura e ataque.
+- Não possui classificação SSS.
+
+### 🌸 + 🔥 Fogo
+- A cada cinco ondas, há reparo automático.
+- Aliados com afinidade de fogo recebem velocidade de ataque.
+
+### 🌸 + 🧠 Superinteligência
+- Aproximadamente a cada duas ondas, o jogador recebe recursos de acordo com seu nível.
+
+## ☀️ Fusões do Núcleo do Sol — complemento
+As sete combinações recentes estão organizadas em documento separado, incluindo Sol + Lua (Eclipse) e a proposta ainda não aprovada Sol + Sakura. Não duplicar nem transformar propostas em mecânicas definitivas.
+
+## ⚠️ Lacunas e regras
+- Este catálogo contém apenas as fusões e efeitos que conseguimos recuperar com segurança. Não afirmar que é a lista completa de todas as combinações do jogo.
+- O criador confirmou que todas as fusões do Inferno já foram feitas; não listar combinações do Inferno como pendentes apenas por falta de descrição.
+- Primitivo + Sol e Primitivo + Máquinas já foram feitas; Primitivo + Lua foi definida nesta conversa.
+- Primitivo + Anjos, Inferno, Fogo, Gelo, Oceanos, Superinteligência e Dragão foram confirmadas como feitas. Primitivo + Natureza foi indicada como provavelmente feita.
+- Não inventar efeitos, tempos, percentuais, exceções, nomes ou balanceamento.
+- Não apagar nem substituir documentos existentes.
+- Não implementar nada no código sem autorização explícita.
+- Este é o projeto Porta-Bandeira Resenha, separado de Blue Lock FIFA.
