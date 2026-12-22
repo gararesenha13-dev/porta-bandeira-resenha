@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Guarda da bandeira</title>
+<link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Pixelify+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>@@CSS@@</style>
+</head>
+<body>
+<h1 id="logo">Guarda da bandeira</h1>
+<div class="topbar"><button class="opt" id="shopbtn" type="button" style="margin-bottom:8px;flex:none">Loja (B)</button> <button class="opt" id="quitbtn" type="button" style="margin-bottom:8px;flex:none">Sair e salvar</button> <button class="opt" id="skipbtn" type="button" style="margin-bottom:8px;flex:none">Pular espera (N)</button> <button class="opt" id="autobtn" type="button" style="margin-bottom:8px;flex:none">Auto: desligado</button> <button class="opt" id="mutebtn" type="button" style="margin-bottom:8px;flex:none">Som: ligado</button></div>
+<div id="wrap">
+  <canvas id="c" width="900" height="900"></canvas>
+  <div class="ov" id="title"><canvas id="tc" width="450" height="450"></canvas>
+    <div class="tbanner"><div class="trib"></div><div class="tcrown">&#9819;</div><b id="tname">PORTA-BANDEIRA</b><small>DEFENDA &middot; CONQUISTE &middot; VEN&Ccedil;A</small></div>
+    <div class="tbtns"><button class="tb pri" type="button" data-a="start">START GAME</button><button class="tb" type="button" data-a="opt">OPTIONS</button><button class="tb" type="button" data-a="saves">SAVES</button><button class="tb" type="button" data-a="cred">CREDITS</button><button class="tb" type="button" data-a="quit">QUIT</button></div>
+    <span class="tcorner ttag">Uma batalha pela gl&oacute;ria!</span><span class="tcorner tver">v1.0.0</span><span class="tcorner tteam">&#9819; Porta-Bandeira Team</span><span class="tcorner tjt">Juntos at&eacute; o fim!</span></div>
+  <div class="ov" id="pnl" hidden><div class="card" id="pcard"></div></div>
+  <div class="ov" id="slots" hidden><div class="card" style="max-width:820px"><button class="opt" id="sback" type="button" style="margin-bottom:8px">&larr; Menu principal</button><h2>Escolha seu save</h2><p id="sprof"></p><div class="slotgrid" id="slotgrid"></div></div></div>
+  <div class="ov" id="menu">
+    <div class="card">
+      <button class="opt" id="mback" type="button" style="margin-bottom:8px">&larr; Menu principal</button>
+      <h2>Monte seu equipamento</h2>
+      <p id="mnote" style="color:var(--muted)"></p>
+      <p>Eles vêm de todos os lados atrás da bandeira. Se um deles sair da arena com ela, acabou.</p>
+      <div class="grp"><b>Arma 1 (tecla 1). As barras mostram dano, cadência e alcance</b><div class="opts" id="o-w1"></div></div>
+      <div class="grp"><b>Arma 2 (tecla 2)</b><div class="opts" id="o-w2"></div></div>
+      <div class="grp"><b>Equipamento (barra de espaço)</b><div class="opts" id="o-g"></div></div>
+      <div class="grp"><b>Habilidade inicial</b><div class="opts" id="o-sk"></div></div>
+      <div class="vit"><div class="vi" id="vi1"><b>Vitrine de armas</b><small>Passe o mouse ou toque numa arma para ver o tiro dela.</small></div><canvas id="vc1" width="300" height="128"></canvas></div>
+      <div class="grp"><b>Ilha (desbloqueia pelo nível)</b><div class="opts" id="o-isl"></div><small id="islinfo" style="display:block;margin-top:4px;color:var(--muted)"></small></div>
+      <div class="grp"><b>Jogador</b><div class="opts" id="o-prof"></div><div style="display:flex;gap:6px;margin-top:6px"><input id="pname" maxlength="14" placeholder="Novo jogador" style="flex:1;font:inherit;padding:6px 8px;border:2px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)"><button class="opt" id="padd" type="button" style="flex:none">Criar</button></div><small id="pinfo" style="display:block;margin-top:4px;color:var(--muted)"></small></div>
+      <div class="grp"><b>Slot de save</b><div class="opts" id="o-slot"></div></div>
+      <div class="grp"><b>Levar o save para outro aparelho</b><textarea id="xcode" rows="2" placeholder="C\u00f3digo do save" style="width:100%;font:inherit;font-size:11px;padding:6px;border:2px solid var(--line);border-radius:6px;background:var(--panel);color:var(--ink)"></textarea><div class="opts"><button class="opt" id="xexp" type="button">Gerar c\u00f3digo do slot</button><button class="opt" id="ximp" type="button">Importar no slot (sobrescreve)</button></div></div>
+      <button class="go" id="start">Defender a bandeira</button>
+      <button class="go" id="cont2" style="background:var(--panel);color:var(--ink)" hidden>Continuar jogo salvo</button>
+      <div class="keys">WASD ou setas movem. Mouse mira e atira (segure para atirar sem parar). Passe por cima da bandeira caída para devolvê-la à base. Shift dá uma esquiva rápida e Q solta uma onda de choque. B abre a loja a qualquer momento (o jogo pausa).</div>
+    </div>
+  </div>
+  <div class="ov" id="shop" hidden>
+    <div class="card shopc" id="shopcard" data-tab="up">
+      <div class="shead"><div class="slogo">PORTA-BANDEIRA</div><div class="stit"><h2>LOJA</h2><span>Compre itens e melhore sua experi&ecirc;ncia no jogo!</span></div><div class="coin"><i></i><span id="cash"></span></div></div>
+      <p id="shopmsg"></p><p id="mine"></p>
+      <div class="sbody"><nav class="snav"><button class="opt snb" type="button" data-t="up" aria-pressed="true">Melhorias</button><button class="opt snb" type="button" data-t="def" aria-pressed="false">Defesas e torres</button><button class="opt snb" type="button" data-t="card" aria-pressed="false">Cartas de poder</button><button class="opt snb" type="button" data-t="arm" aria-pressed="false">Armas</button></nav>
+      <div class="spanes">
+        <section data-p="up"><div id="ups"></div></section>
+        <section data-p="def"><b>Defesas</b><div id="def"></div><b style="display:block;margin-top:10px">Torres</b><div id="tw"></div></section>
+        <section data-p="card"><p>Cartas ficam at&eacute; o fim da partida.</p><div id="cards"></div><button class="opt" id="reroll" type="button" style="margin-top:8px"></button></section>
+        <section data-p="arm"><p>Troca a arma que est&aacute; em m&atilde;os.</p><div id="arsenal"></div><div class="vit"><div class="vi" id="vi2"><b>Vitrine</b></div><canvas id="vc2" width="300" height="128"></canvas></div></section>
+      </div></div>
+      <div class="sfoot"><span class="tip">Dica: a loja abre depois de cada onda. Suas ofertas ficam salvas.</span><button class="go" id="cont" type="button">Pr&oacute;xima onda</button></div>
+    </div>
+  </div>
+  <div class="ov" id="confirm" hidden><div class="card"><h2>Esse slot j&aacute; tem um jogo salvo</h2><p id="cmsg"></p><button class="go" id="cyes">Sobrescrever e come\u00e7ar jogo novo</button><button class="go" id="cload" style="background:var(--panel);color:var(--ink)">Continuar o save</button><button class="go" id="cno" style="background:var(--panel);color:var(--ink)">Voltar</button></div></div>
+  <div class="ov" id="over" hidden>
+    <div class="card">
+      <h2 id="ot">Bandeira perdida</h2>
+      <p id="os"></p>
+      <button class="go" id="again">Trocar equipamento e jogar de novo</button>
+    </div>
+  </div>
+</div>
+<div id="touch"><div id="pad"></div><div class="tb"><button data-k=" ">Equip.</button><button data-k="Shift">Esquiva</button><button data-k="q">Choque</button><button data-k="r">R</button><button data-k="1">Arma 1</button><button data-k="2">Arma 2</button><button data-k="n">Pular</button></div></div>
+<script>@@JS@@</script>
+</body>
+</html>
